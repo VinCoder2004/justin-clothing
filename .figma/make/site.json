@@ -1,0 +1,10 @@
+{
+  "description": "A polished storefront that helps customers browse products, discover deals, and shop with ease.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
